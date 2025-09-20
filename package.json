@@ -1,0 +1,21 @@
+{
+  "name": "repaso-parcial-habitacion-56",
+  "version": "1.0.0",
+  "description": "Proyecto Node.js - Repaso Parcial (56) - Vector 'habitacion' para hotel",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "ejs": "^3.1.9",
+    "express": "^4.21.2",
+    "express-validator": "^6.15.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "author": "",
+  "license": "MIT"
+}
